@@ -3,6 +3,7 @@
 * Monophonic for start
 * Polyphonic later
 ## Midi control
+* USB-host for midi-keyboard
 ## Sequencer
 * Simple implementation for testing
 * Could be expanded
