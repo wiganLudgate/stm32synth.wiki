@@ -1,6 +1,11 @@
 # Detailed features
 ## Analog synthesizer
+* Monophonic for start
+* Polyphonic later
 ## Midi control
+## Sequencer
+* Simple implementation for testing
+* Could be expanded
 ## Screen and interface
 * Use a 2.4 inch 320x240 pixel screen with touch from ITEAD.
 * Show current instrument settings and more.
@@ -19,3 +24,4 @@ Control of volume for a note.
 * Reverb - Echo-like effect with multiple bounces.
 * Chorus - Multiple detuned voices of same note.
 * Distortion - Overdriven amplification for harsh sound.
+* LFO - Low frequency oscillator
