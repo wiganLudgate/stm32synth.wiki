@@ -10,3 +10,6 @@ USB and MIDI specifications:
 
 * [MIDI note reference](https://computermusicresource.com/midikeys.html)
 * [Frequency calculation from note](https://pages.mtu.edu/~suits/NoteFreqCalcs.html)
+
+Datasheets:
+* [DAC chip - CS43L22](https://statics.cirrus.com/pubs/proDatasheet/CS43L22_F2.pdf)
